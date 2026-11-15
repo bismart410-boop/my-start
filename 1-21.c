@@ -49,34 +49,31 @@ int get_line(int n) {
 
 void detab(int n, int i, int col) {
      	extern char line[];
-
-	while ((col % n) != 0) {
-        	line[i] = ' ';
-                i++, col++;
-        }
-        line[i] = ' ';
+	
+	if (col % n != 0) {
+		while (col % n != 0) {
+			line[i] = ' ';
+			col++, i++;			
+		} 
+	} else
+		line[i] = ' ', i++, col++;
+		while (col % n != 0) {
+			line[i] = ' ';
+			col++, i++;
+		}
 }
 
 void entab(int n, int i, int col) {
 	extern char line[];
 	
-	if ( (col % n) == 0 && n >= 8) {
-		line[i] = '\t';
-		if (n > 8) {
-			i++, col++;
-			line[i] = ' ';
-		}
-	} else 
-		line[i] = ' ';
-		i++, col++;
 	
 }
 
 void copy(void) {
         extern char line[], text[];
-        int i = 0;
+        extern int t;
+	int i = 0;
         while( (text[t] = line[i]) != '\0') {
-                i++;
-                t++;
+                t++, i++;
         }
 }

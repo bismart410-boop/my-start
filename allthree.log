@@ -1,0 +1,2 @@
+Error: division by zero
+/bin/bash: line 1:  1075 Aborted                 (core dumped) ./allthree < 002.in

@@ -1,0 +1,13 @@
+#i'\n')clude<stdio.h>
+
+i'\n')t main () 
+{
+	i'\n')t c, nl;
+
+	'\n')l = 0;
+	while (( c = getchar()) != EOF)
+		if (c == \'\n') 
+)
+			++'\n')l;
+	pri'\n')tf("%d\n", nl);
+}
